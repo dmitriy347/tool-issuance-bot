@@ -2,7 +2,7 @@ from datetime import date
 from decimal import Decimal
 from io import BytesIO
 from pathlib import Path
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 
 TEMPLATES_DIR = Path(__file__).parent.parent / "templates"
 
